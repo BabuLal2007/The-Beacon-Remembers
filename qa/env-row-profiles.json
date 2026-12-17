@@ -1,0 +1,2647 @@
+[
+  {
+    "file": "ch1_broken_pier.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 489,
+        "sourceY": 489,
+        "gameY": 489,
+        "edge": 12.02
+      },
+      {
+        "y": 468,
+        "sourceY": 468,
+        "gameY": 468,
+        "edge": 9.77
+      },
+      {
+        "y": 487,
+        "sourceY": 487,
+        "gameY": 487,
+        "edge": 8.87
+      },
+      {
+        "y": 488,
+        "sourceY": 488,
+        "gameY": 488,
+        "edge": 7.96
+      },
+      {
+        "y": 469,
+        "sourceY": 469,
+        "gameY": 469,
+        "edge": 6.66
+      },
+      {
+        "y": 473,
+        "sourceY": 473,
+        "gameY": 473,
+        "edge": 6.48
+      },
+      {
+        "y": 437,
+        "sourceY": 437,
+        "gameY": 437,
+        "edge": 6.39
+      },
+      {
+        "y": 386,
+        "sourceY": 386,
+        "gameY": 386,
+        "edge": 4.56
+      },
+      {
+        "y": 438,
+        "sourceY": 438,
+        "gameY": 438,
+        "edge": 4.56
+      },
+      {
+        "y": 400,
+        "sourceY": 400,
+        "gameY": 400,
+        "edge": 4.54
+      },
+      {
+        "y": 474,
+        "sourceY": 474,
+        "gameY": 474,
+        "edge": 3.6
+      },
+      {
+        "y": 548,
+        "sourceY": 548,
+        "gameY": 548,
+        "edge": 3.48
+      }
+    ]
+  },
+  {
+    "file": "ch1_memory_chamber.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 597,
+        "sourceY": 597,
+        "gameY": 597,
+        "edge": 5.38
+      },
+      {
+        "y": 465,
+        "sourceY": 465,
+        "gameY": 465,
+        "edge": 4.97
+      },
+      {
+        "y": 584,
+        "sourceY": 584,
+        "gameY": 584,
+        "edge": 4.08
+      },
+      {
+        "y": 466,
+        "sourceY": 466,
+        "gameY": 466,
+        "edge": 3.72
+      },
+      {
+        "y": 364,
+        "sourceY": 364,
+        "gameY": 364,
+        "edge": 3.65
+      },
+      {
+        "y": 462,
+        "sourceY": 462,
+        "gameY": 462,
+        "edge": 3.59
+      },
+      {
+        "y": 569,
+        "sourceY": 569,
+        "gameY": 569,
+        "edge": 3.5
+      },
+      {
+        "y": 480,
+        "sourceY": 480,
+        "gameY": 480,
+        "edge": 3.46
+      },
+      {
+        "y": 356,
+        "sourceY": 356,
+        "gameY": 356,
+        "edge": 3.34
+      },
+      {
+        "y": 596,
+        "sourceY": 596,
+        "gameY": 596,
+        "edge": 3.32
+      },
+      {
+        "y": 670,
+        "sourceY": 670,
+        "gameY": 670,
+        "edge": 3.21
+      },
+      {
+        "y": 608,
+        "sourceY": 608,
+        "gameY": 608,
+        "edge": 3.16
+      }
+    ]
+  },
+  {
+    "file": "ch1_shore_boat.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 385,
+        "sourceY": 385,
+        "gameY": 385,
+        "edge": 4.73
+      },
+      {
+        "y": 409,
+        "sourceY": 409,
+        "gameY": 409,
+        "edge": 4.25
+      },
+      {
+        "y": 456,
+        "sourceY": 456,
+        "gameY": 456,
+        "edge": 3.86
+      },
+      {
+        "y": 386,
+        "sourceY": 386,
+        "gameY": 386,
+        "edge": 3.4
+      },
+      {
+        "y": 455,
+        "sourceY": 455,
+        "gameY": 455,
+        "edge": 3.19
+      },
+      {
+        "y": 446,
+        "sourceY": 446,
+        "gameY": 446,
+        "edge": 3.1
+      },
+      {
+        "y": 410,
+        "sourceY": 410,
+        "gameY": 410,
+        "edge": 3.03
+      },
+      {
+        "y": 377,
+        "sourceY": 377,
+        "gameY": 377,
+        "edge": 2.98
+      },
+      {
+        "y": 335,
+        "sourceY": 335,
+        "gameY": 335,
+        "edge": 2.95
+      },
+      {
+        "y": 334,
+        "sourceY": 334,
+        "gameY": 334,
+        "edge": 2.83
+      },
+      {
+        "y": 378,
+        "sourceY": 378,
+        "gameY": 378,
+        "edge": 2.6
+      },
+      {
+        "y": 686,
+        "sourceY": 686,
+        "gameY": 686,
+        "edge": 2.53
+      }
+    ]
+  },
+  {
+    "file": "ch1_shore_far.png",
+    "size": "1280x720",
+    "alphaRange": [
+      86,
+      371
+    ],
+    "alpha90Range": null,
+    "peaks": [
+      {
+        "y": 364,
+        "sourceY": 364,
+        "gameY": 364,
+        "edge": 3.07
+      },
+      {
+        "y": 363,
+        "sourceY": 363,
+        "gameY": 363,
+        "edge": 2.99
+      },
+      {
+        "y": 325,
+        "sourceY": 325,
+        "gameY": 325,
+        "edge": 2.55
+      },
+      {
+        "y": 365,
+        "sourceY": 365,
+        "gameY": 365,
+        "edge": 2.4
+      },
+      {
+        "y": 368,
+        "sourceY": 368,
+        "gameY": 368,
+        "edge": 1.86
+      },
+      {
+        "y": 366,
+        "sourceY": 366,
+        "gameY": 366,
+        "edge": 1.84
+      },
+      {
+        "y": 367,
+        "sourceY": 367,
+        "gameY": 367,
+        "edge": 1.76
+      },
+      {
+        "y": 369,
+        "sourceY": 369,
+        "gameY": 369,
+        "edge": 1.67
+      },
+      {
+        "y": 362,
+        "sourceY": 362,
+        "gameY": 362,
+        "edge": 1.58
+      },
+      {
+        "y": 331,
+        "sourceY": 331,
+        "gameY": 331,
+        "edge": 1.33
+      },
+      {
+        "y": 370,
+        "sourceY": 370,
+        "gameY": 370,
+        "edge": 1.29
+      },
+      {
+        "y": 329,
+        "sourceY": 329,
+        "gameY": 329,
+        "edge": 1.1
+      }
+    ]
+  },
+  {
+    "file": "ch1_shore_fg.png",
+    "size": "1280x720",
+    "alphaRange": [
+      372,
+      719
+    ],
+    "alpha90Range": [
+      656,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 601,
+        "sourceY": 601,
+        "gameY": 601,
+        "edge": 5.2
+      },
+      {
+        "y": 602,
+        "sourceY": 602,
+        "gameY": 602,
+        "edge": 4.04
+      },
+      {
+        "y": 656,
+        "sourceY": 656,
+        "gameY": 656,
+        "edge": 3.59
+      },
+      {
+        "y": 628,
+        "sourceY": 628,
+        "gameY": 628,
+        "edge": 3.03
+      },
+      {
+        "y": 629,
+        "sourceY": 629,
+        "gameY": 629,
+        "edge": 2.82
+      },
+      {
+        "y": 679,
+        "sourceY": 679,
+        "gameY": 679,
+        "edge": 2.71
+      },
+      {
+        "y": 677,
+        "sourceY": 677,
+        "gameY": 677,
+        "edge": 2.63
+      },
+      {
+        "y": 686,
+        "sourceY": 686,
+        "gameY": 686,
+        "edge": 2.55
+      },
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 2.51
+      },
+      {
+        "y": 660,
+        "sourceY": 660,
+        "gameY": 660,
+        "edge": 2.48
+      },
+      {
+        "y": 631,
+        "sourceY": 631,
+        "gameY": 631,
+        "edge": 2.4
+      },
+      {
+        "y": 657,
+        "sourceY": 657,
+        "gameY": 657,
+        "edge": 2.2
+      }
+    ]
+  },
+  {
+    "file": "ch1_shore_ground.png",
+    "size": "1280x720",
+    "alphaRange": [
+      255,
+      676
+    ],
+    "alpha90Range": [
+      459,
+      587
+    ],
+    "peaks": [
+      {
+        "y": 456,
+        "sourceY": 456,
+        "gameY": 456,
+        "edge": 5.22
+      },
+      {
+        "y": 597,
+        "sourceY": 597,
+        "gameY": 597,
+        "edge": 3.53
+      },
+      {
+        "y": 662,
+        "sourceY": 662,
+        "gameY": 662,
+        "edge": 3.37
+      },
+      {
+        "y": 593,
+        "sourceY": 593,
+        "gameY": 593,
+        "edge": 3.28
+      },
+      {
+        "y": 434,
+        "sourceY": 434,
+        "gameY": 434,
+        "edge": 3.15
+      },
+      {
+        "y": 435,
+        "sourceY": 435,
+        "gameY": 435,
+        "edge": 2.97
+      },
+      {
+        "y": 594,
+        "sourceY": 594,
+        "gameY": 594,
+        "edge": 2.84
+      },
+      {
+        "y": 651,
+        "sourceY": 651,
+        "gameY": 651,
+        "edge": 2.76
+      },
+      {
+        "y": 533,
+        "sourceY": 533,
+        "gameY": 533,
+        "edge": 2.69
+      },
+      {
+        "y": 598,
+        "sourceY": 598,
+        "gameY": 598,
+        "edge": 2.67
+      },
+      {
+        "y": 457,
+        "sourceY": 457,
+        "gameY": 457,
+        "edge": 2.65
+      },
+      {
+        "y": 650,
+        "sourceY": 650,
+        "gameY": 650,
+        "edge": 2.65
+      }
+    ]
+  },
+  {
+    "file": "ch1_shore_sea.png",
+    "size": "1280x720",
+    "alphaRange": [
+      294,
+      476
+    ],
+    "alpha90Range": [
+      302,
+      364
+    ],
+    "peaks": [
+      {
+        "y": 456,
+        "sourceY": 456,
+        "gameY": 456,
+        "edge": 7.52
+      },
+      {
+        "y": 366,
+        "sourceY": 366,
+        "gameY": 366,
+        "edge": 6.1
+      },
+      {
+        "y": 457,
+        "sourceY": 457,
+        "gameY": 457,
+        "edge": 6.01
+      },
+      {
+        "y": 365,
+        "sourceY": 365,
+        "gameY": 365,
+        "edge": 5.22
+      },
+      {
+        "y": 411,
+        "sourceY": 411,
+        "gameY": 411,
+        "edge": 5.07
+      },
+      {
+        "y": 460,
+        "sourceY": 460,
+        "gameY": 460,
+        "edge": 4.5
+      },
+      {
+        "y": 367,
+        "sourceY": 367,
+        "gameY": 367,
+        "edge": 4.48
+      },
+      {
+        "y": 455,
+        "sourceY": 455,
+        "gameY": 455,
+        "edge": 4.44
+      },
+      {
+        "y": 364,
+        "sourceY": 364,
+        "gameY": 364,
+        "edge": 4.17
+      },
+      {
+        "y": 386,
+        "sourceY": 386,
+        "gameY": 386,
+        "edge": 4.04
+      },
+      {
+        "y": 461,
+        "sourceY": 461,
+        "gameY": 461,
+        "edge": 3.75
+      },
+      {
+        "y": 385,
+        "sourceY": 385,
+        "gameY": 385,
+        "edge": 3.48
+      }
+    ]
+  },
+  {
+    "file": "ch1_shore_sky.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 3.05
+      },
+      {
+        "y": 718,
+        "sourceY": 718,
+        "gameY": 718,
+        "edge": 0.66
+      },
+      {
+        "y": 334,
+        "sourceY": 334,
+        "gameY": 334,
+        "edge": 0.56
+      },
+      {
+        "y": 371,
+        "sourceY": 371,
+        "gameY": 371,
+        "edge": 0.55
+      },
+      {
+        "y": 643,
+        "sourceY": 643,
+        "gameY": 643,
+        "edge": 0.53
+      },
+      {
+        "y": 393,
+        "sourceY": 393,
+        "gameY": 393,
+        "edge": 0.47
+      },
+      {
+        "y": 642,
+        "sourceY": 642,
+        "gameY": 642,
+        "edge": 0.45
+      },
+      {
+        "y": 461,
+        "sourceY": 461,
+        "gameY": 461,
+        "edge": 0.45
+      },
+      {
+        "y": 450,
+        "sourceY": 450,
+        "gameY": 450,
+        "edge": 0.43
+      },
+      {
+        "y": 370,
+        "sourceY": 370,
+        "gameY": 370,
+        "edge": 0.42
+      },
+      {
+        "y": 419,
+        "sourceY": 419,
+        "gameY": 419,
+        "edge": 0.42
+      },
+      {
+        "y": 360,
+        "sourceY": 360,
+        "gameY": 360,
+        "edge": 0.4
+      }
+    ]
+  },
+  {
+    "file": "ch2_cottage_ext.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 597,
+        "sourceY": 597,
+        "gameY": 597,
+        "edge": 4.86
+      },
+      {
+        "y": 339,
+        "sourceY": 339,
+        "gameY": 339,
+        "edge": 4.41
+      },
+      {
+        "y": 578,
+        "sourceY": 578,
+        "gameY": 578,
+        "edge": 4.22
+      },
+      {
+        "y": 360,
+        "sourceY": 360,
+        "gameY": 360,
+        "edge": 4.07
+      },
+      {
+        "y": 403,
+        "sourceY": 403,
+        "gameY": 403,
+        "edge": 3.82
+      },
+      {
+        "y": 601,
+        "sourceY": 601,
+        "gameY": 601,
+        "edge": 3.25
+      },
+      {
+        "y": 550,
+        "sourceY": 550,
+        "gameY": 550,
+        "edge": 3.23
+      },
+      {
+        "y": 608,
+        "sourceY": 608,
+        "gameY": 608,
+        "edge": 3.07
+      },
+      {
+        "y": 656,
+        "sourceY": 656,
+        "gameY": 656,
+        "edge": 3
+      },
+      {
+        "y": 516,
+        "sourceY": 516,
+        "gameY": 516,
+        "edge": 2.97
+      },
+      {
+        "y": 555,
+        "sourceY": 555,
+        "gameY": 555,
+        "edge": 2.93
+      },
+      {
+        "y": 607,
+        "sourceY": 607,
+        "gameY": 607,
+        "edge": 2.86
+      }
+    ]
+  },
+  {
+    "file": "ch2_courtyard.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 512,
+        "sourceY": 512,
+        "gameY": 512,
+        "edge": 4.69
+      },
+      {
+        "y": 477,
+        "sourceY": 477,
+        "gameY": 477,
+        "edge": 4.19
+      },
+      {
+        "y": 348,
+        "sourceY": 348,
+        "gameY": 348,
+        "edge": 4.02
+      },
+      {
+        "y": 533,
+        "sourceY": 533,
+        "gameY": 533,
+        "edge": 3.91
+      },
+      {
+        "y": 476,
+        "sourceY": 476,
+        "gameY": 476,
+        "edge": 3.57
+      },
+      {
+        "y": 535,
+        "sourceY": 535,
+        "gameY": 535,
+        "edge": 3.47
+      },
+      {
+        "y": 640,
+        "sourceY": 640,
+        "gameY": 640,
+        "edge": 3.41
+      },
+      {
+        "y": 502,
+        "sourceY": 502,
+        "gameY": 502,
+        "edge": 3.31
+      },
+      {
+        "y": 521,
+        "sourceY": 521,
+        "gameY": 521,
+        "edge": 3.26
+      },
+      {
+        "y": 522,
+        "sourceY": 522,
+        "gameY": 522,
+        "edge": 3.24
+      },
+      {
+        "y": 639,
+        "sourceY": 639,
+        "gameY": 639,
+        "edge": 3.08
+      },
+      {
+        "y": 436,
+        "sourceY": 436,
+        "gameY": 436,
+        "edge": 3.03
+      }
+    ]
+  },
+  {
+    "file": "ch2_keeper_study.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 395,
+        "sourceY": 395,
+        "gameY": 395,
+        "edge": 5.29
+      },
+      {
+        "y": 361,
+        "sourceY": 361,
+        "gameY": 361,
+        "edge": 5.29
+      },
+      {
+        "y": 352,
+        "sourceY": 352,
+        "gameY": 352,
+        "edge": 5.22
+      },
+      {
+        "y": 345,
+        "sourceY": 345,
+        "gameY": 345,
+        "edge": 4.46
+      },
+      {
+        "y": 354,
+        "sourceY": 354,
+        "gameY": 354,
+        "edge": 3.56
+      },
+      {
+        "y": 344,
+        "sourceY": 344,
+        "gameY": 344,
+        "edge": 3.46
+      },
+      {
+        "y": 373,
+        "sourceY": 373,
+        "gameY": 373,
+        "edge": 3.17
+      },
+      {
+        "y": 377,
+        "sourceY": 377,
+        "gameY": 377,
+        "edge": 2.92
+      },
+      {
+        "y": 360,
+        "sourceY": 360,
+        "gameY": 360,
+        "edge": 2.91
+      },
+      {
+        "y": 363,
+        "sourceY": 363,
+        "gameY": 363,
+        "edge": 2.86
+      },
+      {
+        "y": 335,
+        "sourceY": 335,
+        "gameY": 335,
+        "edge": 2.85
+      },
+      {
+        "y": 428,
+        "sourceY": 428,
+        "gameY": 428,
+        "edge": 2.84
+      }
+    ]
+  },
+  {
+    "file": "ch2_village_dark.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 340,
+        "sourceY": 340,
+        "gameY": 340,
+        "edge": 7.94
+      },
+      {
+        "y": 471,
+        "sourceY": 471,
+        "gameY": 471,
+        "edge": 4.7
+      },
+      {
+        "y": 656,
+        "sourceY": 656,
+        "gameY": 656,
+        "edge": 4.66
+      },
+      {
+        "y": 597,
+        "sourceY": 597,
+        "gameY": 597,
+        "edge": 4.49
+      },
+      {
+        "y": 366,
+        "sourceY": 366,
+        "gameY": 366,
+        "edge": 4.46
+      },
+      {
+        "y": 348,
+        "sourceY": 348,
+        "gameY": 348,
+        "edge": 4.41
+      },
+      {
+        "y": 496,
+        "sourceY": 496,
+        "gameY": 496,
+        "edge": 4.1
+      },
+      {
+        "y": 556,
+        "sourceY": 556,
+        "gameY": 556,
+        "edge": 4.07
+      },
+      {
+        "y": 652,
+        "sourceY": 652,
+        "gameY": 652,
+        "edge": 3.76
+      },
+      {
+        "y": 590,
+        "sourceY": 590,
+        "gameY": 590,
+        "edge": 3.68
+      },
+      {
+        "y": 570,
+        "sourceY": 570,
+        "gameY": 570,
+        "edge": 3.65
+      },
+      {
+        "y": 341,
+        "sourceY": 341,
+        "gameY": 341,
+        "edge": 3.63
+      }
+    ]
+  },
+  {
+    "file": "ch2_village_lit.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 340,
+        "sourceY": 340,
+        "gameY": 340,
+        "edge": 7.05
+      },
+      {
+        "y": 338,
+        "sourceY": 338,
+        "gameY": 338,
+        "edge": 6.44
+      },
+      {
+        "y": 332,
+        "sourceY": 332,
+        "gameY": 332,
+        "edge": 6.15
+      },
+      {
+        "y": 341,
+        "sourceY": 341,
+        "gameY": 341,
+        "edge": 6.03
+      },
+      {
+        "y": 348,
+        "sourceY": 348,
+        "gameY": 348,
+        "edge": 5.67
+      },
+      {
+        "y": 344,
+        "sourceY": 344,
+        "gameY": 344,
+        "edge": 4.41
+      },
+      {
+        "y": 347,
+        "sourceY": 347,
+        "gameY": 347,
+        "edge": 3.96
+      },
+      {
+        "y": 555,
+        "sourceY": 555,
+        "gameY": 555,
+        "edge": 3.73
+      },
+      {
+        "y": 596,
+        "sourceY": 596,
+        "gameY": 596,
+        "edge": 3.69
+      },
+      {
+        "y": 483,
+        "sourceY": 483,
+        "gameY": 483,
+        "edge": 3.57
+      },
+      {
+        "y": 546,
+        "sourceY": 546,
+        "gameY": 546,
+        "edge": 3.19
+      },
+      {
+        "y": 580,
+        "sourceY": 580,
+        "gameY": 580,
+        "edge": 3.08
+      }
+    ]
+  },
+  {
+    "file": "ch3_bridge_broken.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 337,
+        "sourceY": 337,
+        "gameY": 337,
+        "edge": 11.69
+      },
+      {
+        "y": 340,
+        "sourceY": 340,
+        "gameY": 340,
+        "edge": 7.37
+      },
+      {
+        "y": 325,
+        "sourceY": 325,
+        "gameY": 325,
+        "edge": 6.97
+      },
+      {
+        "y": 341,
+        "sourceY": 341,
+        "gameY": 341,
+        "edge": 6.84
+      },
+      {
+        "y": 352,
+        "sourceY": 352,
+        "gameY": 352,
+        "edge": 4.52
+      },
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 4.38
+      },
+      {
+        "y": 327,
+        "sourceY": 327,
+        "gameY": 327,
+        "edge": 3.88
+      },
+      {
+        "y": 460,
+        "sourceY": 460,
+        "gameY": 460,
+        "edge": 3.75
+      },
+      {
+        "y": 338,
+        "sourceY": 338,
+        "gameY": 338,
+        "edge": 3.43
+      },
+      {
+        "y": 339,
+        "sourceY": 339,
+        "gameY": 339,
+        "edge": 3.31
+      },
+      {
+        "y": 331,
+        "sourceY": 331,
+        "gameY": 331,
+        "edge": 3.28
+      },
+      {
+        "y": 702,
+        "sourceY": 702,
+        "gameY": 702,
+        "edge": 3.25
+      }
+    ]
+  },
+  {
+    "file": "ch3_bridge_rebuilt.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 327,
+        "sourceY": 327,
+        "gameY": 327,
+        "edge": 15.64
+      },
+      {
+        "y": 337,
+        "sourceY": 337,
+        "gameY": 337,
+        "edge": 7.11
+      },
+      {
+        "y": 505,
+        "sourceY": 505,
+        "gameY": 505,
+        "edge": 6.85
+      },
+      {
+        "y": 336,
+        "sourceY": 336,
+        "gameY": 336,
+        "edge": 6.73
+      },
+      {
+        "y": 338,
+        "sourceY": 338,
+        "gameY": 338,
+        "edge": 6.46
+      },
+      {
+        "y": 366,
+        "sourceY": 366,
+        "gameY": 366,
+        "edge": 5.56
+      },
+      {
+        "y": 372,
+        "sourceY": 372,
+        "gameY": 372,
+        "edge": 5.15
+      },
+      {
+        "y": 329,
+        "sourceY": 329,
+        "gameY": 329,
+        "edge": 4.75
+      },
+      {
+        "y": 326,
+        "sourceY": 326,
+        "gameY": 326,
+        "edge": 4.56
+      },
+      {
+        "y": 340,
+        "sourceY": 340,
+        "gameY": 340,
+        "edge": 4.24
+      },
+      {
+        "y": 364,
+        "sourceY": 364,
+        "gameY": 364,
+        "edge": 4.15
+      },
+      {
+        "y": 506,
+        "sourceY": 506,
+        "gameY": 506,
+        "edge": 4.05
+      }
+    ]
+  },
+  {
+    "file": "ch3_passage_far.png",
+    "size": "1280x720",
+    "alphaRange": [
+      101,
+      464
+    ],
+    "alpha90Range": null,
+    "peaks": [
+      {
+        "y": 357,
+        "sourceY": 357,
+        "gameY": 357,
+        "edge": 13.02
+      },
+      {
+        "y": 358,
+        "sourceY": 358,
+        "gameY": 358,
+        "edge": 9.65
+      },
+      {
+        "y": 464,
+        "sourceY": 464,
+        "gameY": 464,
+        "edge": 1.79
+      },
+      {
+        "y": 465,
+        "sourceY": 465,
+        "gameY": 465,
+        "edge": 1.72
+      },
+      {
+        "y": 331,
+        "sourceY": 331,
+        "gameY": 331,
+        "edge": 1.53
+      },
+      {
+        "y": 356,
+        "sourceY": 356,
+        "gameY": 356,
+        "edge": 1.48
+      },
+      {
+        "y": 332,
+        "sourceY": 332,
+        "gameY": 332,
+        "edge": 1.47
+      },
+      {
+        "y": 457,
+        "sourceY": 457,
+        "gameY": 457,
+        "edge": 1.45
+      },
+      {
+        "y": 330,
+        "sourceY": 330,
+        "gameY": 330,
+        "edge": 1.35
+      },
+      {
+        "y": 341,
+        "sourceY": 341,
+        "gameY": 341,
+        "edge": 1.14
+      },
+      {
+        "y": 337,
+        "sourceY": 337,
+        "gameY": 337,
+        "edge": 1.12
+      },
+      {
+        "y": 463,
+        "sourceY": 463,
+        "gameY": 463,
+        "edge": 1.12
+      }
+    ]
+  },
+  {
+    "file": "ch3_passage_fg.png",
+    "size": "1280x720",
+    "alphaRange": [
+      368,
+      719
+    ],
+    "alpha90Range": null,
+    "peaks": [
+      {
+        "y": 672,
+        "sourceY": 672,
+        "gameY": 672,
+        "edge": 1.48
+      },
+      {
+        "y": 718,
+        "sourceY": 718,
+        "gameY": 718,
+        "edge": 1.46
+      },
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 1.44
+      },
+      {
+        "y": 673,
+        "sourceY": 673,
+        "gameY": 673,
+        "edge": 0.94
+      },
+      {
+        "y": 649,
+        "sourceY": 649,
+        "gameY": 649,
+        "edge": 0.93
+      },
+      {
+        "y": 713,
+        "sourceY": 713,
+        "gameY": 713,
+        "edge": 0.9
+      },
+      {
+        "y": 704,
+        "sourceY": 704,
+        "gameY": 704,
+        "edge": 0.89
+      },
+      {
+        "y": 712,
+        "sourceY": 712,
+        "gameY": 712,
+        "edge": 0.87
+      },
+      {
+        "y": 533,
+        "sourceY": 533,
+        "gameY": 533,
+        "edge": 0.84
+      },
+      {
+        "y": 699,
+        "sourceY": 699,
+        "gameY": 699,
+        "edge": 0.77
+      },
+      {
+        "y": 714,
+        "sourceY": 714,
+        "gameY": 714,
+        "edge": 0.76
+      },
+      {
+        "y": 698,
+        "sourceY": 698,
+        "gameY": 698,
+        "edge": 0.76
+      }
+    ]
+  },
+  {
+    "file": "ch3_passage_path.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": null,
+    "peaks": [
+      {
+        "y": 534,
+        "sourceY": 534,
+        "gameY": 534,
+        "edge": 3.11
+      },
+      {
+        "y": 417,
+        "sourceY": 417,
+        "gameY": 417,
+        "edge": 2.8
+      },
+      {
+        "y": 392,
+        "sourceY": 392,
+        "gameY": 392,
+        "edge": 2.52
+      },
+      {
+        "y": 402,
+        "sourceY": 402,
+        "gameY": 402,
+        "edge": 2.33
+      },
+      {
+        "y": 388,
+        "sourceY": 388,
+        "gameY": 388,
+        "edge": 2.25
+      },
+      {
+        "y": 533,
+        "sourceY": 533,
+        "gameY": 533,
+        "edge": 1.96
+      },
+      {
+        "y": 447,
+        "sourceY": 447,
+        "gameY": 447,
+        "edge": 1.89
+      },
+      {
+        "y": 458,
+        "sourceY": 458,
+        "gameY": 458,
+        "edge": 1.88
+      },
+      {
+        "y": 331,
+        "sourceY": 331,
+        "gameY": 331,
+        "edge": 1.79
+      },
+      {
+        "y": 395,
+        "sourceY": 395,
+        "gameY": 395,
+        "edge": 1.75
+      },
+      {
+        "y": 425,
+        "sourceY": 425,
+        "gameY": 425,
+        "edge": 1.73
+      },
+      {
+        "y": 401,
+        "sourceY": 401,
+        "gameY": 401,
+        "edge": 1.63
+      }
+    ]
+  },
+  {
+    "file": "ch3_passage_sea.png",
+    "size": "1280x720",
+    "alphaRange": [
+      270,
+      719
+    ],
+    "alpha90Range": null,
+    "peaks": [
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 4.83
+      },
+      {
+        "y": 330,
+        "sourceY": 330,
+        "gameY": 330,
+        "edge": 3.94
+      },
+      {
+        "y": 331,
+        "sourceY": 331,
+        "gameY": 331,
+        "edge": 2.83
+      },
+      {
+        "y": 329,
+        "sourceY": 329,
+        "gameY": 329,
+        "edge": 2.54
+      },
+      {
+        "y": 631,
+        "sourceY": 631,
+        "gameY": 631,
+        "edge": 2.22
+      },
+      {
+        "y": 522,
+        "sourceY": 522,
+        "gameY": 522,
+        "edge": 2.1
+      },
+      {
+        "y": 717,
+        "sourceY": 717,
+        "gameY": 717,
+        "edge": 2.07
+      },
+      {
+        "y": 542,
+        "sourceY": 542,
+        "gameY": 542,
+        "edge": 2.03
+      },
+      {
+        "y": 669,
+        "sourceY": 669,
+        "gameY": 669,
+        "edge": 1.98
+      },
+      {
+        "y": 616,
+        "sourceY": 616,
+        "gameY": 616,
+        "edge": 1.97
+      },
+      {
+        "y": 568,
+        "sourceY": 568,
+        "gameY": 568,
+        "edge": 1.92
+      },
+      {
+        "y": 394,
+        "sourceY": 394,
+        "gameY": 394,
+        "edge": 1.89
+      }
+    ]
+  },
+  {
+    "file": "ch3_passage_sky.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 3.14
+      },
+      {
+        "y": 718,
+        "sourceY": 718,
+        "gameY": 718,
+        "edge": 1.48
+      },
+      {
+        "y": 579,
+        "sourceY": 579,
+        "gameY": 579,
+        "edge": 0.77
+      },
+      {
+        "y": 578,
+        "sourceY": 578,
+        "gameY": 578,
+        "edge": 0.73
+      },
+      {
+        "y": 593,
+        "sourceY": 593,
+        "gameY": 593,
+        "edge": 0.66
+      },
+      {
+        "y": 521,
+        "sourceY": 521,
+        "gameY": 521,
+        "edge": 0.64
+      },
+      {
+        "y": 617,
+        "sourceY": 617,
+        "gameY": 617,
+        "edge": 0.62
+      },
+      {
+        "y": 525,
+        "sourceY": 525,
+        "gameY": 525,
+        "edge": 0.48
+      },
+      {
+        "y": 590,
+        "sourceY": 590,
+        "gameY": 590,
+        "edge": 0.47
+      },
+      {
+        "y": 580,
+        "sourceY": 580,
+        "gameY": 580,
+        "edge": 0.46
+      },
+      {
+        "y": 639,
+        "sourceY": 639,
+        "gameY": 639,
+        "edge": 0.46
+      },
+      {
+        "y": 510,
+        "sourceY": 510,
+        "gameY": 510,
+        "edge": 0.46
+      }
+    ]
+  },
+  {
+    "file": "ch3_storm_terrace.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 359,
+        "sourceY": 359,
+        "gameY": 359,
+        "edge": 16.53
+      },
+      {
+        "y": 356,
+        "sourceY": 356,
+        "gameY": 356,
+        "edge": 9.75
+      },
+      {
+        "y": 355,
+        "sourceY": 355,
+        "gameY": 355,
+        "edge": 7.08
+      },
+      {
+        "y": 369,
+        "sourceY": 369,
+        "gameY": 369,
+        "edge": 6.81
+      },
+      {
+        "y": 403,
+        "sourceY": 403,
+        "gameY": 403,
+        "edge": 6.51
+      },
+      {
+        "y": 363,
+        "sourceY": 363,
+        "gameY": 363,
+        "edge": 6.29
+      },
+      {
+        "y": 362,
+        "sourceY": 362,
+        "gameY": 362,
+        "edge": 6.19
+      },
+      {
+        "y": 368,
+        "sourceY": 368,
+        "gameY": 368,
+        "edge": 6.03
+      },
+      {
+        "y": 367,
+        "sourceY": 367,
+        "gameY": 367,
+        "edge": 5.9
+      },
+      {
+        "y": 360,
+        "sourceY": 360,
+        "gameY": 360,
+        "edge": 5.62
+      },
+      {
+        "y": 422,
+        "sourceY": 422,
+        "gameY": 422,
+        "edge": 5.35
+      },
+      {
+        "y": 401,
+        "sourceY": 401,
+        "gameY": 401,
+        "edge": 5.31
+      }
+    ]
+  },
+  {
+    "file": "ch4_approach_fg.png",
+    "size": "1280x720",
+    "alphaRange": [
+      468,
+      719
+    ],
+    "alpha90Range": [
+      660,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 703,
+        "sourceY": 703,
+        "gameY": 703,
+        "edge": 3.23
+      },
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 3.05
+      },
+      {
+        "y": 673,
+        "sourceY": 673,
+        "gameY": 673,
+        "edge": 2.77
+      },
+      {
+        "y": 718,
+        "sourceY": 718,
+        "gameY": 718,
+        "edge": 2.49
+      },
+      {
+        "y": 704,
+        "sourceY": 704,
+        "gameY": 704,
+        "edge": 2.13
+      },
+      {
+        "y": 696,
+        "sourceY": 696,
+        "gameY": 696,
+        "edge": 2.13
+      },
+      {
+        "y": 699,
+        "sourceY": 699,
+        "gameY": 699,
+        "edge": 2.1
+      },
+      {
+        "y": 640,
+        "sourceY": 640,
+        "gameY": 640,
+        "edge": 2.06
+      },
+      {
+        "y": 668,
+        "sourceY": 668,
+        "gameY": 668,
+        "edge": 2.04
+      },
+      {
+        "y": 653,
+        "sourceY": 653,
+        "gameY": 653,
+        "edge": 2.04
+      },
+      {
+        "y": 697,
+        "sourceY": 697,
+        "gameY": 697,
+        "edge": 2.03
+      },
+      {
+        "y": 672,
+        "sourceY": 672,
+        "gameY": 672,
+        "edge": 2.02
+      }
+    ]
+  },
+  {
+    "file": "ch4_approach_path.png",
+    "size": "1280x720",
+    "alphaRange": [
+      406,
+      719
+    ],
+    "alpha90Range": [
+      694,
+      718
+    ],
+    "peaks": [
+      {
+        "y": 659,
+        "sourceY": 659,
+        "gameY": 659,
+        "edge": 3.36
+      },
+      {
+        "y": 608,
+        "sourceY": 608,
+        "gameY": 608,
+        "edge": 3.34
+      },
+      {
+        "y": 435,
+        "sourceY": 435,
+        "gameY": 435,
+        "edge": 3.3
+      },
+      {
+        "y": 482,
+        "sourceY": 482,
+        "gameY": 482,
+        "edge": 3.23
+      },
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 3.11
+      },
+      {
+        "y": 544,
+        "sourceY": 544,
+        "gameY": 544,
+        "edge": 3.07
+      },
+      {
+        "y": 607,
+        "sourceY": 607,
+        "gameY": 607,
+        "edge": 2.72
+      },
+      {
+        "y": 490,
+        "sourceY": 490,
+        "gameY": 490,
+        "edge": 2.68
+      },
+      {
+        "y": 507,
+        "sourceY": 507,
+        "gameY": 507,
+        "edge": 2.67
+      },
+      {
+        "y": 718,
+        "sourceY": 718,
+        "gameY": 718,
+        "edge": 2.45
+      },
+      {
+        "y": 551,
+        "sourceY": 551,
+        "gameY": 551,
+        "edge": 2.38
+      },
+      {
+        "y": 491,
+        "sourceY": 491,
+        "gameY": 491,
+        "edge": 2.36
+      }
+    ]
+  },
+  {
+    "file": "ch4_approach_sea.png",
+    "size": "1280x720",
+    "alphaRange": [
+      452,
+      719
+    ],
+    "alpha90Range": null,
+    "peaks": [
+      {
+        "y": 493,
+        "sourceY": 493,
+        "gameY": 493,
+        "edge": 31.9
+      },
+      {
+        "y": 492,
+        "sourceY": 492,
+        "gameY": 492,
+        "edge": 10.56
+      },
+      {
+        "y": 567,
+        "sourceY": 567,
+        "gameY": 567,
+        "edge": 3.4
+      },
+      {
+        "y": 606,
+        "sourceY": 606,
+        "gameY": 606,
+        "edge": 2.9
+      },
+      {
+        "y": 673,
+        "sourceY": 673,
+        "gameY": 673,
+        "edge": 2.8
+      },
+      {
+        "y": 672,
+        "sourceY": 672,
+        "gameY": 672,
+        "edge": 2.76
+      },
+      {
+        "y": 568,
+        "sourceY": 568,
+        "gameY": 568,
+        "edge": 2.33
+      },
+      {
+        "y": 642,
+        "sourceY": 642,
+        "gameY": 642,
+        "edge": 2.3
+      },
+      {
+        "y": 553,
+        "sourceY": 553,
+        "gameY": 553,
+        "edge": 2.26
+      },
+      {
+        "y": 660,
+        "sourceY": 660,
+        "gameY": 660,
+        "edge": 2.21
+      },
+      {
+        "y": 643,
+        "sourceY": 643,
+        "gameY": 643,
+        "edge": 2.19
+      },
+      {
+        "y": 611,
+        "sourceY": 611,
+        "gameY": 611,
+        "edge": 2.16
+      }
+    ]
+  },
+  {
+    "file": "ch4_approach_sky.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 4.23
+      },
+      {
+        "y": 718,
+        "sourceY": 718,
+        "gameY": 718,
+        "edge": 1
+      },
+      {
+        "y": 530,
+        "sourceY": 530,
+        "gameY": 530,
+        "edge": 0.95
+      },
+      {
+        "y": 519,
+        "sourceY": 519,
+        "gameY": 519,
+        "edge": 0.92
+      },
+      {
+        "y": 516,
+        "sourceY": 516,
+        "gameY": 516,
+        "edge": 0.89
+      },
+      {
+        "y": 501,
+        "sourceY": 501,
+        "gameY": 501,
+        "edge": 0.86
+      },
+      {
+        "y": 515,
+        "sourceY": 515,
+        "gameY": 515,
+        "edge": 0.84
+      },
+      {
+        "y": 512,
+        "sourceY": 512,
+        "gameY": 512,
+        "edge": 0.84
+      },
+      {
+        "y": 520,
+        "sourceY": 520,
+        "gameY": 520,
+        "edge": 0.83
+      },
+      {
+        "y": 325,
+        "sourceY": 325,
+        "gameY": 325,
+        "edge": 0.82
+      },
+      {
+        "y": 531,
+        "sourceY": 531,
+        "gameY": 531,
+        "edge": 0.8
+      },
+      {
+        "y": 539,
+        "sourceY": 539,
+        "gameY": 539,
+        "edge": 0.79
+      }
+    ]
+  },
+  {
+    "file": "ch4_approach_tower.png",
+    "size": "1280x720",
+    "alphaRange": [
+      65,
+      601
+    ],
+    "alpha90Range": null,
+    "peaks": [
+      {
+        "y": 497,
+        "sourceY": 497,
+        "gameY": 497,
+        "edge": 12.1
+      },
+      {
+        "y": 493,
+        "sourceY": 493,
+        "gameY": 493,
+        "edge": 6.44
+      },
+      {
+        "y": 496,
+        "sourceY": 496,
+        "gameY": 496,
+        "edge": 3.45
+      },
+      {
+        "y": 430,
+        "sourceY": 430,
+        "gameY": 430,
+        "edge": 3.37
+      },
+      {
+        "y": 501,
+        "sourceY": 501,
+        "gameY": 501,
+        "edge": 3.34
+      },
+      {
+        "y": 554,
+        "sourceY": 554,
+        "gameY": 554,
+        "edge": 2.4
+      },
+      {
+        "y": 561,
+        "sourceY": 561,
+        "gameY": 561,
+        "edge": 2.15
+      },
+      {
+        "y": 553,
+        "sourceY": 553,
+        "gameY": 553,
+        "edge": 2.12
+      },
+      {
+        "y": 498,
+        "sourceY": 498,
+        "gameY": 498,
+        "edge": 2.02
+      },
+      {
+        "y": 562,
+        "sourceY": 562,
+        "gameY": 562,
+        "edge": 2.01
+      },
+      {
+        "y": 383,
+        "sourceY": 383,
+        "gameY": 383,
+        "edge": 2.01
+      },
+      {
+        "y": 404,
+        "sourceY": 404,
+        "gameY": 404,
+        "edge": 2
+      }
+    ]
+  },
+  {
+    "file": "ch4_entry_hall.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 439,
+        "sourceY": 439,
+        "gameY": 439,
+        "edge": 5.36
+      },
+      {
+        "y": 432,
+        "sourceY": 432,
+        "gameY": 432,
+        "edge": 5.06
+      },
+      {
+        "y": 433,
+        "sourceY": 433,
+        "gameY": 433,
+        "edge": 4.18
+      },
+      {
+        "y": 622,
+        "sourceY": 622,
+        "gameY": 622,
+        "edge": 4.08
+      },
+      {
+        "y": 430,
+        "sourceY": 430,
+        "gameY": 430,
+        "edge": 4.02
+      },
+      {
+        "y": 455,
+        "sourceY": 455,
+        "gameY": 455,
+        "edge": 3.74
+      },
+      {
+        "y": 353,
+        "sourceY": 353,
+        "gameY": 353,
+        "edge": 3.73
+      },
+      {
+        "y": 440,
+        "sourceY": 440,
+        "gameY": 440,
+        "edge": 3.43
+      },
+      {
+        "y": 550,
+        "sourceY": 550,
+        "gameY": 550,
+        "edge": 3.34
+      },
+      {
+        "y": 431,
+        "sourceY": 431,
+        "gameY": 431,
+        "edge": 3.28
+      },
+      {
+        "y": 663,
+        "sourceY": 663,
+        "gameY": 663,
+        "edge": 2.98
+      },
+      {
+        "y": 590,
+        "sourceY": 590,
+        "gameY": 590,
+        "edge": 2.97
+      }
+    ]
+  },
+  {
+    "file": "ch4_exterior_full.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 659,
+        "sourceY": 659,
+        "gameY": 659,
+        "edge": 4.71
+      },
+      {
+        "y": 642,
+        "sourceY": 642,
+        "gameY": 642,
+        "edge": 4.08
+      },
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 4.03
+      },
+      {
+        "y": 430,
+        "sourceY": 430,
+        "gameY": 430,
+        "edge": 3.31
+      },
+      {
+        "y": 583,
+        "sourceY": 583,
+        "gameY": 583,
+        "edge": 3.13
+      },
+      {
+        "y": 658,
+        "sourceY": 658,
+        "gameY": 658,
+        "edge": 2.97
+      },
+      {
+        "y": 641,
+        "sourceY": 641,
+        "gameY": 641,
+        "edge": 2.96
+      },
+      {
+        "y": 544,
+        "sourceY": 544,
+        "gameY": 544,
+        "edge": 2.89
+      },
+      {
+        "y": 493,
+        "sourceY": 493,
+        "gameY": 493,
+        "edge": 2.83
+      },
+      {
+        "y": 490,
+        "sourceY": 490,
+        "gameY": 490,
+        "edge": 2.76
+      },
+      {
+        "y": 591,
+        "sourceY": 591,
+        "gameY": 591,
+        "edge": 2.66
+      },
+      {
+        "y": 660,
+        "sourceY": 660,
+        "gameY": 660,
+        "edge": 2.65
+      }
+    ]
+  },
+  {
+    "file": "ch4_lens_room.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 352,
+        "sourceY": 352,
+        "gameY": 352,
+        "edge": 9.48
+      },
+      {
+        "y": 360,
+        "sourceY": 360,
+        "gameY": 360,
+        "edge": 8.52
+      },
+      {
+        "y": 361,
+        "sourceY": 361,
+        "gameY": 361,
+        "edge": 8.45
+      },
+      {
+        "y": 374,
+        "sourceY": 374,
+        "gameY": 374,
+        "edge": 7.38
+      },
+      {
+        "y": 584,
+        "sourceY": 584,
+        "gameY": 584,
+        "edge": 7.25
+      },
+      {
+        "y": 583,
+        "sourceY": 583,
+        "gameY": 583,
+        "edge": 7.08
+      },
+      {
+        "y": 578,
+        "sourceY": 578,
+        "gameY": 578,
+        "edge": 6.59
+      },
+      {
+        "y": 661,
+        "sourceY": 661,
+        "gameY": 661,
+        "edge": 6.25
+      },
+      {
+        "y": 521,
+        "sourceY": 521,
+        "gameY": 521,
+        "edge": 5.58
+      },
+      {
+        "y": 719,
+        "sourceY": 719,
+        "gameY": 719,
+        "edge": 5.48
+      },
+      {
+        "y": 534,
+        "sourceY": 534,
+        "gameY": 534,
+        "edge": 5.22
+      },
+      {
+        "y": 577,
+        "sourceY": 577,
+        "gameY": 577,
+        "edge": 5.08
+      }
+    ]
+  },
+  {
+    "file": "ch4_lighthouse_door.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 453,
+        "sourceY": 453,
+        "gameY": 453,
+        "edge": 5.37
+      },
+      {
+        "y": 436,
+        "sourceY": 436,
+        "gameY": 436,
+        "edge": 4.22
+      },
+      {
+        "y": 543,
+        "sourceY": 543,
+        "gameY": 543,
+        "edge": 4.15
+      },
+      {
+        "y": 589,
+        "sourceY": 589,
+        "gameY": 589,
+        "edge": 3.93
+      },
+      {
+        "y": 590,
+        "sourceY": 590,
+        "gameY": 590,
+        "edge": 3.84
+      },
+      {
+        "y": 553,
+        "sourceY": 553,
+        "gameY": 553,
+        "edge": 3.6
+      },
+      {
+        "y": 651,
+        "sourceY": 651,
+        "gameY": 651,
+        "edge": 3.48
+      },
+      {
+        "y": 554,
+        "sourceY": 554,
+        "gameY": 554,
+        "edge": 3.44
+      },
+      {
+        "y": 530,
+        "sourceY": 530,
+        "gameY": 530,
+        "edge": 3.42
+      },
+      {
+        "y": 650,
+        "sourceY": 650,
+        "gameY": 650,
+        "edge": 3.32
+      },
+      {
+        "y": 529,
+        "sourceY": 529,
+        "gameY": 529,
+        "edge": 3
+      },
+      {
+        "y": 369,
+        "sourceY": 369,
+        "gameY": 369,
+        "edge": 2.95
+      }
+    ]
+  },
+  {
+    "file": "ch4_stairs_upper.png",
+    "size": "1280x720",
+    "alphaRange": [
+      0,
+      719
+    ],
+    "alpha90Range": [
+      0,
+      719
+    ],
+    "peaks": [
+      {
+        "y": 376,
+        "sourceY": 376,
+        "gameY": 376,
+        "edge": 11.21
+      },
+      {
+        "y": 374,
+        "sourceY": 374,
+        "gameY": 374,
+        "edge": 10.58
+      },
+      {
+        "y": 377,
+        "sourceY": 377,
+        "gameY": 377,
+        "edge": 9.33
+      },
+      {
+        "y": 458,
+        "sourceY": 458,
+        "gameY": 458,
+        "edge": 8.84
+      },
+      {
+        "y": 384,
+        "sourceY": 384,
+        "gameY": 384,
+        "edge": 8.28
+      },
+      {
+        "y": 447,
+        "sourceY": 447,
+        "gameY": 447,
+        "edge": 6.02
+      },
+      {
+        "y": 428,
+        "sourceY": 428,
+        "gameY": 428,
+        "edge": 5.92
+      },
+      {
+        "y": 465,
+        "sourceY": 465,
+        "gameY": 465,
+        "edge": 5.45
+      },
+      {
+        "y": 445,
+        "sourceY": 445,
+        "gameY": 445,
+        "edge": 5.35
+      },
+      {
+        "y": 442,
+        "sourceY": 442,
+        "gameY": 442,
+        "edge": 5.23
+      },
+      {
+        "y": 385,
+        "sourceY": 385,
+        "gameY": 385,
+        "edge": 4.9
+      },
+      {
+        "y": 464,
+        "sourceY": 464,
+        "gameY": 464,
+        "edge": 4.72
+      }
+    ]
+  }
+]

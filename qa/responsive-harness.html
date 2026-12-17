@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Responsive QA harness</title>
+  <style>
+    body { margin: 0; background: #111; color: #eee; font: 14px system-ui; }
+    .frame-wrap { margin: 12px; }
+    .label { padding: 4px 0; }
+    iframe { display: block; width: var(--w); height: var(--h); border: 1px solid #d4af63; background: #000; }
+    .portrait { --w: 390px; --h: 844px; }
+    .short { --w: 844px; --h: 390px; }
+    .desktop { --w: 1280px; --h: 720px; }
+    .notched { --w: 390px; --h: 844px; border: 24px solid #222; border-top-width: 48px; border-bottom-width: 36px; box-sizing: content-box; }
+  </style>
+</head>
+<body>
+  <div class="frame-wrap"><div class="label">390x844 portrait</div><iframe class="portrait" src="http://localhost:4173/"></iframe></div>
+  <div class="frame-wrap"><div class="label">844x390 short landscape</div><iframe class="short" src="http://localhost:4173/"></iframe></div>
+  <div class="frame-wrap"><div class="label">1280x720 desktop</div><iframe class="desktop" src="http://localhost:4173/"></iframe></div>
+  <div class="frame-wrap"><div class="label">390x844 notched emulation</div><iframe class="notched" src="http://localhost:4173/"></iframe></div>
+</body>
+</html>
